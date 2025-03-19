@@ -6,7 +6,7 @@ To get this project up and running is quite fast in most cases. You can also rea
 
 1. Clone the repository:
    ```
-   git clone https://github.com/your-username/vyos-config-viewer.git
+   git clone https://github.com/MadsZBC/FastAPI-Vyos.git
    cd vyos-config-viewer
    ```
 
