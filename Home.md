@@ -1,1 +1,1 @@
-Welcome to the FastAPI-Vyos wiki!
+Welcome to the Wiki!
